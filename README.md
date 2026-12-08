@@ -25,16 +25,16 @@ Iteration 1: AI-generated implementation
 ## Iteration 2
 
 What changed:
--
+Updated the method to find the largest number.
 
 What improved:
--
+3 tests now pass.
 
 What still failed and why:
--
+Likely the empty-array test.
 
 Commit message:
--
+Iteration 2: largest value implementation
 
 ---
 
